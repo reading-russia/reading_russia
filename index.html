@@ -265,6 +265,29 @@
   }
   .book-link:hover { opacity: 0.7; }
 
+  /* ===== BOOK COVER ===== */
+  .book-content {
+    display: flex;
+    gap: 1.5rem;
+  }
+  .book-cover {
+    flex-shrink: 0;
+    width: 100px;
+    height: auto;
+    border-radius: 3px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+    object-fit: cover;
+    align-self: flex-start;
+  }
+  .book-text {
+    flex: 1;
+    min-width: 0;
+  }
+  @media (max-width: 640px) {
+    .book-content { gap: 1rem; }
+    .book-cover { width: 75px; }
+  }
+
   /* ===== PRICING ===== */
   .pricing-details {
     display: flex;
@@ -480,143 +503,193 @@
   <div class="book-list">
 
     <div class="book">
-      <div class="book-header">
-        <span class="book-num">1</span>
-        <span class="book-title">Russian Fairy Tales (selected)</span>
+      <div class="book-content">
+        <img class="book-cover" src="817YAYrg5kL._SL1360_.jpg" alt="Russian Fairy Tales cover">
+        <div class="book-text">
+          <div class="book-header">
+            <span class="book-num">1</span>
+            <span class="book-title">Russian Fairy Tales (selected)</span>
+          </div>
+          <div class="book-meta">
+            <span class="book-author">Traditional / Afanasyev</span>
+            <span class="book-tags">2 sessions</span>
+          </div>
+          <div class="book-desc">Baba Yaga, the Firebird, Vasilisa the Beautiful. The foundation of Russian storytelling — magical, vivid, culturally essential.</div>
+          <div class="book-discussion">Discussion — <em>Russian vs. Western fairy tales. Values, fears, humor.</em></div>
+          <a class="book-link" href="https://www.goodreads.com/book/show/164695.Russian_Fairy_Tales" target="_blank">Goodreads →</a>
+        </div>
       </div>
-      <div class="book-meta">
-        <span class="book-author">Traditional / Afanasyev</span>
-        <span class="book-tags">2 sessions</span>
-      </div>
-      <div class="book-desc">Baba Yaga, the Firebird, Vasilisa the Beautiful. The foundation of Russian storytelling — magical, vivid, culturally essential.</div>
-      <div class="book-discussion">Discussion — <em>Russian vs. Western fairy tales. Values, fears, humor.</em></div>
-      <a class="book-link" href="https://www.goodreads.com/book/show/164695.Russian_Fairy_Tales" target="_blank">Goodreads →</a>
     </div>
 
     <div class="book">
-      <div class="book-header">
-        <span class="book-num">2</span>
-        <span class="book-title">Fairy Tales in Verse (selected)</span>
+      <div class="book-content">
+        <img class="book-cover" src="81vpC3l46fL._SL1280_.jpg" alt="Pushkin Fairy Tales cover">
+        <div class="book-text">
+          <div class="book-header">
+            <span class="book-num">2</span>
+            <span class="book-title">Fairy Tales in Verse (selected)</span>
+          </div>
+          <div class="book-meta">
+            <span class="book-author">Alexander Pushkin</span>
+            <span class="book-tags">2 sessions</span>
+          </div>
+          <div class="book-desc">The founding figure of Russian literature, introduced through enchanting verse fairy tales (Tsar Saltan, The Golden Cockerel).</div>
+          <div class="book-discussion">Discussion — <em>Pushkin's transformation of folklore into art. His role in Russian identity.</em></div>
+          <a class="book-link" href="https://www.goodreads.com/book/show/1354164.Fairy_Tales" target="_blank">Goodreads →</a>
+        </div>
       </div>
-      <div class="book-meta">
-        <span class="book-author">Alexander Pushkin</span>
-        <span class="book-tags">2 sessions</span>
-      </div>
-      <div class="book-desc">The founding figure of Russian literature, introduced through enchanting verse fairy tales (Tsar Saltan, The Golden Cockerel).</div>
-      <div class="book-discussion">Discussion — <em>Pushkin's transformation of folklore into art. His role in Russian identity.</em></div>
-      <a class="book-link" href="https://www.goodreads.com/book/show/1354164.Fairy_Tales" target="_blank">Goodreads →</a>
     </div>
 
     <div class="book">
-      <div class="book-header">
-        <span class="book-num">3</span>
-        <span class="book-title">The Malachite Box (selected tales)</span>
+      <div class="book-content">
+        <img class="book-cover" src="7056317.jpg" alt="Malachite Casket cover">
+        <div class="book-text">
+          <div class="book-header">
+            <span class="book-num">3</span>
+            <span class="book-title">The Malachite Box (selected tales)</span>
+          </div>
+          <div class="book-meta">
+            <span class="book-author">Pavel Bazhov</span>
+            <span class="book-tags">2 sessions</span>
+          </div>
+          <div class="book-desc">Magical tales from the Ural Mountains — stonecutters, craftsmen, supernatural beings. A bridge between folklore and authored literature.</div>
+          <div class="book-discussion">Discussion — <em>The real and the magical. People, craft, and nature.</em></div>
+          <a class="book-link" href="https://www.goodreads.com/book/show/177952.Malachite_Casket" target="_blank">Goodreads →</a>
+        </div>
       </div>
-      <div class="book-meta">
-        <span class="book-author">Pavel Bazhov</span>
-        <span class="book-tags">2 sessions</span>
-      </div>
-      <div class="book-desc">Magical tales from the Ural Mountains — stonecutters, craftsmen, supernatural beings. A bridge between folklore and authored literature.</div>
-      <div class="book-discussion">Discussion — <em>The real and the magical. People, craft, and nature.</em></div>
-      <a class="book-link" href="https://www.goodreads.com/book/show/177952.Malachite_Casket" target="_blank">Goodreads →</a>
     </div>
 
     <div class="book">
-      <div class="book-header">
-        <span class="book-num">4</span>
-        <span class="book-title">Selected Short Stories</span>
+      <div class="book-content">
+        <img class="book-cover" src="899395.jpg" alt="Chekhov Kashtanka cover">
+        <div class="book-text">
+          <div class="book-header">
+            <span class="book-num">4</span>
+            <span class="book-title">Selected Short Stories</span>
+          </div>
+          <div class="book-meta">
+            <span class="book-author">Anton Chekhov</span>
+            <span class="book-tags">2 sessions</span>
+          </div>
+          <div class="book-desc">Hand-picked stories showing Chekhov's range: Kashtanka, Boys, The Bet. Short, punchy, deeply human.</div>
+          <div class="book-discussion">Discussion — <em>How Chekhov captures human behavior in a few pages.</em></div>
+          <a class="book-link" href="https://www.goodreads.com/book/show/899395.Kashtanka" target="_blank">Goodreads →</a>
+        </div>
       </div>
-      <div class="book-meta">
-        <span class="book-author">Anton Chekhov</span>
-        <span class="book-tags">2 sessions</span>
-      </div>
-      <div class="book-desc">Hand-picked stories showing Chekhov's range: Kashtanka, Boys, The Bet. Short, punchy, deeply human.</div>
-      <div class="book-discussion">Discussion — <em>How Chekhov captures human behavior in a few pages.</em></div>
-      <a class="book-link" href="https://www.goodreads.com/book/show/899395.Kashtanka" target="_blank">Goodreads →</a>
     </div>
 
     <div class="book">
-      <div class="book-header">
-        <span class="book-num">5</span>
-        <span class="book-title">Christmas Eve & Selected Stories</span>
+      <div class="book-content">
+        <img class="book-cover" src="photo_2026-03-03 09.19.46.jpeg" alt="Gogol Christmas Eve cover">
+        <div class="book-text">
+          <div class="book-header">
+            <span class="book-num">5</span>
+            <span class="book-title">Christmas Eve & Selected Stories</span>
+          </div>
+          <div class="book-meta">
+            <span class="book-author">Nikolai Gogol</span>
+            <span class="book-tags">2 sessions</span>
+          </div>
+          <div class="book-desc">Absurd, spooky, hilarious. Witches, devils, flying blacksmiths. The Overcoat may be added as a supplement.</div>
+          <div class="book-discussion">Discussion — <em>Humor and the supernatural. "We all came out of Gogol's Overcoat."</em></div>
+          <a class="book-link" href="https://www.goodreads.com/book/show/20893322-the-night-before-christmas" target="_blank">Goodreads →</a>
+        </div>
       </div>
-      <div class="book-meta">
-        <span class="book-author">Nikolai Gogol</span>
-        <span class="book-tags">2 sessions</span>
-      </div>
-      <div class="book-desc">Absurd, spooky, hilarious. Witches, devils, flying blacksmiths. The Overcoat may be added as a supplement.</div>
-      <div class="book-discussion">Discussion — <em>Humor and the supernatural. "We all came out of Gogol's Overcoat."</em></div>
-      <a class="book-link" href="https://www.goodreads.com/book/show/20893322-the-night-before-christmas" target="_blank">Goodreads →</a>
     </div>
 
     <div class="book">
-      <div class="book-header">
-        <span class="book-num">6</span>
-        <span class="book-title">Kusaka & Petka at the Dacha</span>
+      <div class="book-content">
+        <img class="book-cover" src="leonid-andreev-kusaka.webp" alt="Andreev Kusaka cover">
+        <div class="book-text">
+          <div class="book-header">
+            <span class="book-num">6</span>
+            <span class="book-title">Kusaka & Petka at the Dacha</span>
+          </div>
+          <div class="book-meta">
+            <span class="book-author">Leonid Andreev</span>
+            <span class="book-tags">2 sessions</span>
+          </div>
+          <div class="book-desc">Raw emotional power. A stray dog learning to trust; a boy escaping to the countryside. Short, direct, psychologically intense.</div>
+          <div class="book-discussion">Discussion — <em>Cruelty, compassion, and the lives of ordinary people.</em></div>
+          <a class="book-link" href="https://www.goodreads.com/book/show/17887341" target="_blank">Goodreads →</a>
+        </div>
       </div>
-      <div class="book-meta">
-        <span class="book-author">Leonid Andreev</span>
-        <span class="book-tags">2 sessions</span>
-      </div>
-      <div class="book-desc">Raw emotional power. A stray dog learning to trust; a boy escaping to the countryside. Short, direct, psychologically intense.</div>
-      <div class="book-discussion">Discussion — <em>Cruelty, compassion, and the lives of ordinary people.</em></div>
-      <a class="book-link" href="https://www.goodreads.com/book/show/17887341" target="_blank">Goodreads →</a>
     </div>
 
     <div class="book">
-      <div class="book-header">
-        <span class="book-num">7</span>
-        <span class="book-title">Mumu</span>
+      <div class="book-content">
+        <img class="book-cover" src="photo_2026-03-03 09.19.54.jpeg" alt="Turgenev Mumu cover">
+        <div class="book-text">
+          <div class="book-header">
+            <span class="book-num">7</span>
+            <span class="book-title">Mumu</span>
+          </div>
+          <div class="book-meta">
+            <span class="book-author">Ivan Turgenev</span>
+            <span class="book-tags">2 sessions</span>
+          </div>
+          <div class="book-desc">A deaf-mute servant and his beloved dog, set against the cruelty of serfdom. An introduction to Russian literature's social conscience.</div>
+          <div class="book-discussion">Discussion — <em>Power, loyalty, and injustice.</em></div>
+          <a class="book-link" href="https://www.goodreads.com/book/show/879879.Mumu" target="_blank">Goodreads →</a>
+        </div>
       </div>
-      <div class="book-meta">
-        <span class="book-author">Ivan Turgenev</span>
-        <span class="book-tags">2 sessions</span>
-      </div>
-      <div class="book-desc">A deaf-mute servant and his beloved dog, set against the cruelty of serfdom. An introduction to Russian literature's social conscience.</div>
-      <div class="book-discussion">Discussion — <em>Power, loyalty, and injustice.</em></div>
-      <a class="book-link" href="https://www.goodreads.com/book/show/879879.Mumu" target="_blank">Goodreads →</a>
     </div>
 
     <div class="book">
-      <div class="book-header">
-        <span class="book-num">8</span>
-        <span class="book-title">White Poodle & Selected Stories</span>
+      <div class="book-content">
+        <img class="book-cover" src="photo_2026-03-03 09.19.56.jpeg" alt="Kuprin White Poodle cover">
+        <div class="book-text">
+          <div class="book-header">
+            <span class="book-num">8</span>
+            <span class="book-title">White Poodle & Selected Stories</span>
+          </div>
+          <div class="book-meta">
+            <span class="book-author">Alexander Kuprin</span>
+            <span class="book-tags">2 sessions</span>
+          </div>
+          <div class="book-desc">A travelling circus troupe, a stolen dog, a child's sense of justice. Warm prose, sympathy for the underdog.</div>
+          <div class="book-discussion">Discussion — <em>Loyalty, courage, and social class.</em></div>
+          <a class="book-link" href="https://www.goodreads.com/book/show/805632.The_Garnet_Bracelet_and_Other_Stories" target="_blank">Goodreads →</a>
+        </div>
       </div>
-      <div class="book-meta">
-        <span class="book-author">Alexander Kuprin</span>
-        <span class="book-tags">2 sessions</span>
-      </div>
-      <div class="book-desc">A travelling circus troupe, a stolen dog, a child's sense of justice. Warm prose, sympathy for the underdog.</div>
-      <div class="book-discussion">Discussion — <em>Loyalty, courage, and social class.</em></div>
-      <a class="book-link" href="https://www.goodreads.com/book/show/805632.The_Garnet_Bracelet_and_Other_Stories" target="_blank">Goodreads →</a>
     </div>
 
     <div class="book">
-      <div class="book-header">
-        <span class="book-num">9</span>
-        <span class="book-title">Mtsyri & Ashik-Kerib</span>
+      <div class="book-content">
+        <img class="book-cover" src="2687841.jpg" alt="Lermontov Mtsyri cover">
+        <div class="book-text">
+          <div class="book-header">
+            <span class="book-num">9</span>
+            <span class="book-title">Mtsyri & Ashik-Kerib</span>
+          </div>
+          <div class="book-meta">
+            <span class="book-author">Mikhail Lermontov</span>
+            <span class="book-tags">2 sessions</span>
+          </div>
+          <div class="book-desc">Pushkin's great successor. A captive monk's escape into the Caucasus; a poor musician's quest for love. Freedom, individuality, beauty.</div>
+          <div class="book-discussion">Discussion — <em>Freedom in Mtsyri. Lermontov vs. Pushkin. The Caucasus.</em></div>
+          <a class="book-link" href="https://www.goodreads.com/book/show/2687841" target="_blank">Goodreads →</a>
+        </div>
       </div>
-      <div class="book-meta">
-        <span class="book-author">Mikhail Lermontov</span>
-        <span class="book-tags">2 sessions</span>
-      </div>
-      <div class="book-desc">Pushkin's great successor. A captive monk's escape into the Caucasus; a poor musician's quest for love. Freedom, individuality, beauty.</div>
-      <div class="book-discussion">Discussion — <em>Freedom in Mtsyri. Lermontov vs. Pushkin. The Caucasus.</em></div>
-      <a class="book-link" href="https://www.goodreads.com/book/show/2687841" target="_blank">Goodreads →</a>
     </div>
 
     <div class="book">
-      <div class="book-header">
-        <span class="book-num">10</span>
-        <span class="book-title">The Captain's Daughter</span>
+      <div class="book-content">
+        <img class="book-cover" src="0bbd04c408a420d90a20718ac433ba21.jpg" alt="Pushkin Captain's Daughter cover">
+        <div class="book-text">
+          <div class="book-header">
+            <span class="book-num">10</span>
+            <span class="book-title">The Captain's Daughter</span>
+          </div>
+          <div class="book-meta">
+            <span class="book-author">Alexander Pushkin</span>
+            <span class="book-tags">2 sessions</span>
+          </div>
+          <div class="book-desc">The program's culmination — a full novel. Adventure during the Pugachev Rebellion: love, honor, war, betrayal.</div>
+          <div class="book-discussion">Discussion — <em>Honor, history, and personal storytelling.</em></div>
+          <a class="book-link" href="https://www.goodreads.com/book/show/604578.The_Captain_s_Daughter" target="_blank">Goodreads →</a>
+        </div>
       </div>
-      <div class="book-meta">
-        <span class="book-author">Alexander Pushkin</span>
-        <span class="book-tags">2 sessions</span>
-      </div>
-      <div class="book-desc">The program's culmination — a full novel. Adventure during the Pugachev Rebellion: love, honor, war, betrayal.</div>
-      <div class="book-discussion">Discussion — <em>Honor, history, and personal storytelling.</em></div>
-      <a class="book-link" href="https://www.goodreads.com/book/show/604578.The_Captain_s_Daughter" target="_blank">Goodreads →</a>
     </div>
 
   </div>
